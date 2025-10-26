@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pkl
+*.joblib
+*.db
+.vscode/
+.env
+data/pcaps/
+models/*.joblib
+detections/detection_log.jsonl
+detections/recent_detections.csv
+notebooks/.ipynb_checkpoints/
